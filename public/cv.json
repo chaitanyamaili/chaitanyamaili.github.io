@@ -8,17 +8,20 @@
   "linkedin": "https://www.linkedin.com/in/chaitanyamaili/",
   "twitter": "",
   "profilePicture": "profile.png",
-  "aboutMe": "15 years building distributed systems at scale. For the last several years I have been functioning as the engineering manager of record for Pantheon's cloud-native infrastructure initiatives — owning architecture decisions, delivery sequencing, cross-team coordination, and the career growth of the engineers doing the work.\n\nAt Pantheon I set the architecture for a multi-year filesystem migration, coordinate across teams, manage the engineers doing the work, and represent the project to engineering leadership. Weekly 1:1s, performance conversations, design reviews, and incremental ownership transfer are the core of how I run the team.\n\nAt Mindtree I managed a 10-member team across concurrent enterprise projects. I ran sprints, conducted performance reviews, participated in hiring, drove quality improvements that cut production bugs by 40%, and owned client relationships end to end.\n\nCloud-native platform infrastructure is where my technical depth and people leadership intersect. That is the environment where I do my best work as an engineering manager.",
+  "aboutMe": "15 years building distributed systems, now leading the file system under 300,000+ customer sites at 99.99% uptime at Pantheon. On track to cut its operational overhead by 30%, served as Incident Commander for 3–5 platform incidents, and led security work toward SOC 2. I own architecture decisions, delivery sequencing, cross-team coordination, and the career growth of the engineers doing the work.\n\nAt Pantheon I set the architecture for a multi-year filesystem migration, coordinate across teams, manage the engineers doing the work, and represent the project to engineering leadership. Weekly 1:1s, performance conversations, design reviews, and incremental ownership transfer are the core of how I run the team.\n\nAt Mindtree I led a 10-member team across 4 concurrent enterprise engagements. I ran sprints, conducted performance reviews, participated in hiring, cut production UI bugs by 40%, and owned client relationships end to end.\n\nCloud-native platform infrastructure is where my technical depth and people leadership intersect. That is the environment where I do my best work as an engineering manager.",
   "workExperience": [
     {
       "title": "Staff Engineer · Technical Lead & People Manager",
       "company": "Pantheon.io",
       "dates": "Jun 2022 - Present",
       "description": [
-        "Engineering manager in function for Pantheon's cloud-native filesystem migration — owned architecture decisions, quarterly roadmap sequencing, cross-team dependency management, and delivery accountability to engineering leadership. On track to reduce operational overhead by 30%.",
-        "Managed 3 engineers through the full complexity of the project: weekly 1:1s, performance conversations, design reviews, and deliberate ownership transfer. 2 engineers have since taken on independently scoped lead work; one is now functioning as a tech lead.",
-        "Partnered with engineering leadership on headcount planning, roadmap sequencing, and cross-team technical alignment. Represented team architecture and delivery status in leadership reviews.",
-        "Contributed hands-on in Go and Terraform — backend microservices and infrastructure-as-code focused on observability, reliability, and reducing operational surface area for on-call engineers."
+        "Lead the migration of Pantheon's distributed file system, the persistence layer under 300,000+ WordPress, Drupal, and decoupled CMS sites on a 99.99% uptime platform, from a legacy filesystem to GCP Cloud Storage on Kubernetes. Own architecture, quarterly sequencing, and cross-team dependencies. On track to reduce operational overhead by 30%.",
+        "Optimized the legacy filesystem ahead of migration, saving $4,000+ per year in recurring cost.",
+        "Manage 3 engineers on a globally distributed team through weekly 1:1s, design reviews, and deliberate ownership transfer. 2 of 3 now run independently scoped lead work, and 1 is acting tech lead.",
+        "Incident Commander for 3–5 platform incidents. I run the response and own the follow-up to reduce customer impact and repeat failures.",
+        "Led a platform security-hardening initiative that advanced Pantheon's SOC 2 compliance objectives.",
+        "Partner with engineering leadership on headcount, roadmap, and cross-team alignment, and report architecture and delivery status in leadership reviews.",
+        "Stay hands-on in Go and Terraform, building backend microservices and infrastructure-as-code for observability and reliability."
       ]
     },
     {
@@ -79,7 +82,7 @@
   "projects": [
     {
       "title": "Cloud-Native Filesystem Modernization - Pantheon",
-      "description": "Technical lead and people manager for Pantheon's flagship infrastructure initiative: migrating a legacy filesystem to GCP Cloud Storage on Kubernetes. Responsible for architecture, cross-team coordination, quarterly roadmap sequencing, and hands-on implementation. Managed 3 engineers through the project; 2 have since taken on independently scoped lead-level work. Delivered meaningful reliability improvements and an estimated 30% reduction in operational overhead.",
+      "description": "Technical lead and people manager for Pantheon's flagship infrastructure initiative: migrating the distributed file system under 300,000+ customer sites (99.99% uptime platform) from a legacy filesystem to GCP Cloud Storage on Kubernetes. Responsible for architecture, cross-team coordination, quarterly roadmap sequencing, and hands-on implementation. On track for a 30% reduction in operational overhead; a prior legacy-filesystem optimization saved $4,000+ per year. Managed 3 engineers; 2 now run independently scoped lead-level work.",
       "tech": "Go, Terraform, Docker, GCP Cloud Storage, Kubernetes"
     },
     {
@@ -149,8 +152,8 @@
     "stats": [
       { "value": "15 yrs", "label": "Engineering Experience", "sub": "IC to tech lead to manager" },
       { "value": "10+", "label": "Engineers Led", "sub": "directly managed at Mindtree" },
-      { "value": "3", "label": "Engineers Mentored", "sub": "2 promoted to lead at Pantheon" },
-      { "value": "2+", "label": "Years as Tech Lead", "sub": "roadmap, delivery, cross-team" }
+      { "value": "3", "label": "Engineers Managed", "sub": "2 promoted to lead at Pantheon" },
+      { "value": "30%", "label": "Lower Operational Overhead", "sub": "new filesystem vs legacy" }
     ],
     "highlights": [
       "Owned the technical roadmap and quarterly sequencing for Pantheon's multi-year filesystem migration — accountable to engineering leadership for delivery and team output.",
