@@ -34,6 +34,7 @@ type CVData = {
     company: string
     dates: string
     description: string[]
+    promotion?: string
   }[]
   education: {
     degree: string

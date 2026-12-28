@@ -7,7 +7,8 @@ type Experience = {
   company: string;
   dates: string;
   description: string[];
-      };
+  promotion?: string;
+};
 
 const WorkExperience = ({ experiences }: { experiences: Experience[] }) => (
   <section>
@@ -23,6 +24,9 @@ const WorkExperience = ({ experiences }: { experiences: Experience[] }) => (
         >
           <h3 className="text-xl font-semibold text-foreground">{exp.title}</h3>
           <h4 className="text-muted-foreground">{exp.company}</h4>
+          {exp.promotion && (
+            <p className="text-sm font-medium text-primary">{exp.promotion}</p>
+          )}
           {exp.dates && (
           <p className="text-muted-foreground text-sm mb-2">{exp.dates}</p>
           )}

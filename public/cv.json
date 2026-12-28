@@ -13,7 +13,8 @@
     {
       "title": "Staff Software Engineer",
       "company": "Pantheon.io",
-      "dates": "Apr 2025 - Present",
+      "dates": "Jun 2022 - Present",
+      "promotion": "Promoted from Senior Software Engineer in April 2025",
       "description": [
         "Set the architecture for moving the file system under 300,000+ WordPress, Drupal and decoupled CMS sites to cloud object storage on Kubernetes; co-authored the approved design and led delivery. Live for new sites; on track to cut operational overhead by 30%.",
         "Designed and built, with teammates contributing, a shared service issuing short-lived, scoped tokens, adopted by other teams.",
@@ -21,33 +22,19 @@
         "Led a platform security-hardening initiative that advanced SOC 2 compliance objectives.",
         "Incident Commander for 3–5 platform incidents, owning the follow-up to reduce customer impact and repeat failures.",
         "Saved $4,000+ per year by optimizing the legacy filesystem ahead of migration.",
-        "Mentor and manage 3 engineers on a globally distributed team; 2 of 3 now run independently scoped lead work and 1 is acting tech lead."
-      ]
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "Pantheon.io",
-      "dates": "Jun 2022 - Mar 2025",
-      "description": [
-        "Designed and shipped backend microservices and infrastructure-as-code in Go and Terraform, focusing on observability, reliability and a smaller operational surface for on-call engineers.",
-        "Built the decoupled microservices platform that orchestrates customer environments at scale; a monorepo tagging strategy cut manual steps in a critical release process by 60%."
+        "Mentor and manage 3 engineers on a globally distributed team; 2 of 3 now run independently scoped lead work and 1 is acting tech lead.",
+        "Built the decoupled microservices platform that orchestrates customer environments at scale; a monorepo tagging strategy cut manual steps in a critical release process by 60%.",
+        "Stay hands-on in Go and Terraform."
       ]
     },
     {
       "title": "Technical Architect",
       "company": "Mindtree",
-      "dates": "Jul 2021 - May 2022",
-      "description": [
-        "Owned full-lifecycle migration of a major enterprise site from CoreMedia to Drupal — scoping through launch, coordinating with client stakeholders throughout to minimise disruption.",
-        "Built project health reporting in Google Data Studio, giving technical leads and business stakeholders visibility into quality trends and milestones."
-      ]
-    },
-    {
-      "title": "Technical Lead",
-      "company": "Mindtree",
-      "dates": "Jun 2018 - Jun 2021",
+      "dates": "Jun 2018 - May 2022",
+      "promotion": "Promoted from Technical Lead in July 2021",
       "description": [
         "Introduced visual regression testing in CI and static analysis via PHPMD — reduced production UI bugs by 40% post-deployment. A team-level culture change, not just a tooling addition.",
+        "Owned full-lifecycle migration of a major enterprise site from CoreMedia to Drupal — scoping through launch, coordinating with client stakeholders throughout to minimise disruption.",
         "Managed a 10-member development team across concurrent enterprise Drupal 8/9 engagements — accountable for technical direction, sprint planning, code quality, hiring decisions, and delivery against client commitments.",
         "Conducted regular 1:1s, performance reviews, and career development conversations with direct reports. Participated in hiring loops and ran structured onboarding for new engineers."
       ]
