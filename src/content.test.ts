@@ -25,3 +25,17 @@ test("cv.json shows one entry per company, with promotions", () => {
     "PRED Solutions | Web Developer | Jul 2009 - Jun 2010 | ",
   ])
 })
+
+test("resume.html stays readable to applicant tracking systems", () => {
+  const cv = read("resume.html")
+  expect(cv).not.toMatch(/letter-spacing:\s*0?\.[1-9]|letter-spacing:\s*[1-9]/)
+  expect(cv).not.toContain('class="two-col"')
+  expect(cv).not.toContain("Experience (continued)")
+  expect(cv).toContain("<h2>Projects</h2>")
+  expect(cv).toContain("Bachelor of Engineering (B.E.)")
+  expect(cv).toContain("Senior Staff / Principal Software Engineer")
+  expect(cv).toContain("<title>Chaitanya-Maili-Resume</title>")
+  for (const k of ["Microservices", "REST APIs", "Infrastructure as Code", "CI/CD"]) {
+    expect(cv).toContain(k)
+  }
+})
