@@ -39,3 +39,7 @@ test("resume.html stays readable to applicant tracking systems", () => {
     expect(cv).toContain(k)
   }
 })
+
+test.each(["resume.html", "index.html", "cv.json"])("%s publishes no phone number", (f) => {
+  expect(read(f)).not.toMatch(/\+91[\s-]*\d{5}[\s-]*\d{5}/)
+})
