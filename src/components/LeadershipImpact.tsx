@@ -15,7 +15,7 @@ type LeadershipData = {
 
 const LeadershipImpact = ({ leadership }: { leadership: LeadershipData }) => (
   <section>
-    <SectionTitle title="Leadership Impact" icon={Users} />
+    <SectionTitle title="Technical Leadership" icon={Users} />
     <div className="space-y-5">
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
         {leadership.stats.map((stat, i) => (

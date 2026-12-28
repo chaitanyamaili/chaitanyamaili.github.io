@@ -3,7 +3,7 @@ import { motion } from "framer-motion"
 import Hero from "./components/Hero"
 import About from "./components/About"
 import Skills from "./components/Skills"
-import Projects from "./components/Projects"
+import Projects, { type Project } from "./components/Projects"
 import WorkExperience from "./components/WorkExperience"
 import Education from "./components/Education"
 import ContactForm from "./components/ContactForm"
@@ -41,12 +41,7 @@ type CVData = {
     dates: string
     description?: string[]
   }[]
-  projects: {
-    title: string
-    description: string
-    tech: string
-    link?: string
-  }[]
+  projects: Project[]
   certificates: {
     title: string
     authority?: string

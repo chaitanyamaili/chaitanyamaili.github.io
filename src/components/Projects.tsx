@@ -9,16 +9,29 @@ import {
   CardContent,
 } from "./ui/card";
 
-type Project = {
+export type Project = {
   title: string;
   tech: string;
-  description: string;
+  description?: string;
   link?: string;
+  problem?: string;
+  decision?: string;
+  tradeoff?: string;
+  reach?: string;
+  result?: string;
 };
+
+const caseParts = [
+  ["problem", "Problem"],
+  ["decision", "Decision"],
+  ["tradeoff", "Trade-off"],
+  ["reach", "Reach"],
+  ["result", "Result"],
+] as const;
 
 const Projects = ({ projects }: { projects: Project[] }) => (
   <section>
-    <SectionTitle title="Engineering Initiatives" icon={Layers} subtitle="Selected projects — framed around team, delivery, and org impact." />
+    <SectionTitle title="Architecture Case Studies" icon={Layers} subtitle="The technical calls I made, and what came of them." />
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       {projects.map((project, index) => (
         <motion.div
@@ -26,7 +39,11 @@ const Projects = ({ projects }: { projects: Project[] }) => (
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.4, delay: index * 0.1 }}
-          className="transition-transform hover:scale-[1.02]"
+          className={
+            project.problem
+              ? "md:col-span-2 lg:col-span-3"
+              : "transition-transform hover:scale-[1.02]"
+          }
         >
           <Card className="hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
@@ -38,7 +55,22 @@ const Projects = ({ projects }: { projects: Project[] }) => (
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <p className="text-muted-foreground mb-4">{project.description}</p>
+              {project.problem ? (
+                <dl className="space-y-3 mb-4">
+                  {caseParts.map(([key, label]) =>
+                    project[key] ? (
+                      <div key={key} className="sm:flex sm:gap-4">
+                        <dt className="sm:w-24 sm:shrink-0 text-sm font-semibold text-foreground">
+                          {label}
+                        </dt>
+                        <dd className="text-muted-foreground">{project[key]}</dd>
+                      </div>
+                    ) : null
+                  )}
+                </dl>
+              ) : (
+                <p className="text-muted-foreground mb-4">{project.description}</p>
+              )}
               {project.link && (
                 <a
                   href={project.link}
