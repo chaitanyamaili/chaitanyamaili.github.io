@@ -11,3 +11,19 @@ test("cv.json leads with four case studies", () => {
 test.each(["resume.html", "index.html"])("%s drops the manager headline", (f) => {
   expect(read(f)).not.toMatch(/Engineering Manager (&nbsp;)?·/)
 })
+
+test("cv.json job history has the right titles and dates", () => {
+  const cv = JSON.parse(read("cv.json"))
+  expect(cv.workExperience.map((j: any) => `${j.company} | ${j.title} | ${j.dates}`)).toEqual([
+    "Pantheon.io | Staff Software Engineer | Apr 2025 - Present",
+    "Pantheon.io | Senior Software Engineer | Jun 2022 - Mar 2025",
+    "Mindtree | Technical Architect | Jul 2021 - May 2022",
+    "Mindtree | Technical Lead | Jun 2018 - Jun 2021",
+    "Adways Innovations India | Tech Lead | Aug 2016 - Apr 2018",
+    "HomeLane | Senior Software Engineer | Feb 2015 - Aug 2016",
+    "ZipDial Mobile Solution | Senior Software Engineer | Apr 2014 - Jan 2015",
+    "StrApp Business Solution Pvt Ltd | Senior Software Engineer | Mar 2011 - Apr 2014",
+    "Snyxius | PHP Developer | Jun 2010 - Mar 2011",
+    "PRED Solutions | Web Developer | Jul 2009 - Jun 2010",
+  ])
+})
